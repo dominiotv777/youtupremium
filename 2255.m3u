@@ -1,1 +1,576 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-chno-"001",STAR CHANNEL USA. (PELICULAS,ESTRENOS,INFORMATIVO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO....
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/StarChannel.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-chno-"002",FMCOSMOS AR. (PELICULAS,INFORMATIVO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+https://canaletaplus.com:3922/live/cosmoslive.m3u8         
+
+#EXTINF:-1 tvg-chno-"003",IMAGEN UNIVERSAL RD(PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://imagenuniversaltv.net:3771/hybrid/play.m3u8         
+
+#EXTINF:-1 tvg-chno-"004",BEST CR (PELICULAS, VARIADO, NOTICIAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO.EN OCASIONES CARGAMOS CONTENIDO.....
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-chno-"005",BUZZER GT. ( PELICULAS, NOTICIAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://tvstream.alojawebgt.net:3434/live/buzzertvlive.m3u8                              
+
+#EXTINF:-1 tvg-chno-"006",CASCARA RD (SERIES PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO..... 
+https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/chunklist.m3u8
+
+#EXTINF:-1 tvg-chno-"007",DOBLE C PE ( PELICULAS,VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://rtmp.eliniktech.com/DobleC/index.m3u8
+
+#EXTINF:-1 tvg-chno-"008",PALMAR RD (PELICULAS, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO. 
+https://streamunoapp.com:3255/live/palmartvlive.m3u8     
+
+#EXTINF:-1 tvg-chno-"009",NITIDA RD. (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. NUESTROS CANALES EN OCASIONES CARGAN CONTENIDO.
+https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
+
+#EXTINF:-1 tvg-chno-"010",ORBIT RD (PELICULA, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO..... 
+https://edge.essastream.com/orbittv/tracks-v1a1/index.m3u8           
+
+#EXTINF:-1 tvg-chno-"011",CONTIVISION CL (PELICULAS,DOCUMENTAL, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO....
+https://unlimited2-cl-isp.dps.live/cm/cm.smil/cm/livestream1/chunks.m3u8                   
+
+#EXTINF:-1 tvg-chno-"012",CINE FAMILIAR USA.  (PELICULAS, INFORMATIVO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8 
+
+#EXTINF:-1 tvg-chno-"013",CRTV .(PELICULAS,VARIADO,INFORMATIVO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+ https://live.obslivestream.com/crtvmux/tracks-v1a1/index.m3u8                 
+ 
+#EXTINF:-1 tvg-chno-"014",MY TIME MOVIE NETWORK ESPAÑA (PELICULAS)
+https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8             
+
+#EXTINF:-1 tvg-chno-"015",BARBE GT (PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO.  CARGANDO CONTENIDO....
+https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8  
+
+#EXTINF:-1 tvg-chno-"016",ÑUBLE CL (VARIADO, PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO.  EN OCASIONES CARGAMOS CONTENIDO.....
+https://tv.arkeo.cl:1936/canalrtv/canalrtv/chunklist.m3u8 
+
+#EXTINF:-1 tvg-chno-"017",ZURQUI CR (VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO.EN OCASIONES CARGAMOS CONTENIDO.....
+https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8                    
+
+#EXTINF:-1 tvg-chno-"018", TVFLORENCIA GT (PELICULAS,CLASICOS,VARIADO, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGAN CONTENIDO.....
+https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8          
+
+#EXTINF:-1 tvg-chno-"019",HISTORIA TV (DOCUMENTAL) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8           
+  
+ #EXTINF:-1 tvg-chno-"020",MAXC (SERIES, PELICULAS, NOTICIAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO....
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/tracks-v1a1/index.ts.m3u8
+
+#EXTINF:-1 tvg-chno-"021",TIGUERITOS RD (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/chunklist.m3u8       
+
+#EXTINF:-1 tvg-chno-"022",NORSELVA. (PELICULAS,VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://live.obslivestream.com/norselvatv/tracks-v1a1/index.m3u8
+
+#EXTINF:-1 tvg-chno-"023",360RFTV( SERIES, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://acceso.mediosdecostarica.com:3638/live/360rftvcrlive.m3u8
+
+#EXTINF:-1 tvg-chno-"024",TIME TV AC (PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. NUESTROS CANALES EN OCASIONES CARGANDO CONTENIDO.....
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2550  
+
+#EXTINF:-1 tvg-chno-"025",TLS TELESELVA (PELICULAS, SERIES, CLASICOS). SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8     
+
+#EXTINF:-1 tvg-chno-"026",SVTV CR. (PELICULAS,INFORMATIVO) SI NO TIENES SEÑAL VOLVEMOS PRONTO.CARGANDO CONTENIDO....
+https://acceso.mediosdecostarica.com:3134/live/sstv2372live.m3u8                
+
+#EXTINF:-1 tvg-chno-"027",TOP LATINO (MUSICA) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://live-evg11.tv360.bitel.com.pe/bitel/toplatino/chunks.m3u8        
+
+#EXTINF:-1 tvg-chno-"028",SONY CINE (PELICULAS,VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....      
+https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8    
+
+#EXTINF:-1 tvg-chno-"029",FMTV (PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+https://s2.tvdatta.com:3307/hybrid/play.m3u8  
+
+#EXTINF:-1 tvg-chno-"030",VIA ALTOMAYO (PELICULAS, ESTRENOS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO....
+https://live.obslivestream.com/viaaltomayomux/tracks-v1a1/index.m3u8  
+
+#EXTINF:-1 tvg-chno-"031",UNICENTRO JUNIN (VARIADO, PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/chunks.m3u8          
+
+#EXTINF:-1 tvg-chno-"032",HMTV RD (PELICULAS, SERIES, NOTICIAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://cdnfox.hostlagarto.com/hmtv/tracks-v1a1/index.m3u8  
+
+#EXTINF:-1 tvg-chno-"033",K-POP  KOREA .(MUSICA ASIATICA) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
+
+#EXTINF:-1 tvg-chno-"034",BOREAL RD (PELICULAS, INFORMATIVO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO....
+https://edge.essastream.com/borealtelevision/tracks-v1a1/index.m3u8          
+
+#EXTINF:-1 tvg-chno-"035",CINE PREMIUM USA ( PELICULAS,VARIADO, INFORMATIVO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8              
+
+#EXTINF:-1 tvg-chno-"036",NEOTV AR (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8                     
+
+#EXTINF:-1 tvg-chno-"037",TV+ CHINCHA DTV (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/chunks.m3u8
+
+#EXTINF:-1 tvg-chno-"038",RUM TIME CRI (PELICULAS)) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO......
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6129                         
+
+#EXTINF:-1 tvg-chno-"039",TELESUR CR (PELICULAS, INFORMATIVO)  SI NO TIENES SEÑAL VOLVEMOS PRONTO.  EN OCASIONES CARGAMOS CONTENIDO.....
+https://s1.tvdatta.com:3582/live/telesurlive.m3u8    
+
+#EXTINF:-1 tvg-chno-"040",TIME COMED (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6127
+
+#EXTINF:-1 tvg-chno-"041",RADIO FRECCIA ITALIA (PELICULAS, VARIADO, MUSICA) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
+ 
+#EXTINF:-1 tvg-chno-"042",AME47 RD (PELICULAS, SERIES, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO......
+https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
+
+#EXTINF:-1 tvg-chno-"043",CONTACTO TV (PELICULAS, VARIADO, DEPORTES ) SI NO TIENES SEÑAL VOLVEMOS PRONTO.EN OCASIONES CARGAMOS CONTENIDO......
+https://live.obslivestream.com/contactotv/tracks-v1a1/index.m3u8                     
+
+#EXTINF:-1 tvg-chno-"044",MACXCINE FAMILY (PELICULAS,SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://183.giatvcdn.com/giatvplayout7/giatv-208817/tracks-v1a1/index.ts.m3u8          
+
+#EXTINF:-1 tvg-chno-"045",RUMBA TV  (PELICULAS, VARIADO, NOTICIAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://tv.sistemasandinos.org/rumbatv/tracks-v1a1/index.m3u8 
+
+#EXTINF:-1 tvg-chno-"046",MEGA CINE RD (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/index.m3u8
+
+#EXTINF:-1 tvg-chno-"047",MELINKANA TV CL (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....  
+https://v1.tustreaming.cl/melinkana/index.m3u8  
+
+#EXTINF:-1 tvg-chno-"048",LATINA INTERNACIONAL RD (PELICULAS, VARIADO)SI NO TIENES SEÑAL VOLVEMOS PRONTO.CARGANDO CONTENIDO....
+https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8   
+
+#EXTINF:-1 tvg-chno-"049",PLANETA SALVAJE (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://live-evg10.tv360.bitel.com.pe/bitel/planetasalvajeSRT-TRA/chunks.m3u8   
+
+#EXTINF:-1 tvg-chno-"050",BUM TV. (PELICULAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO....
+https://movil.ejeserver.com/live/visiondorada.m3u8
+
+#EXTINF:-1 tvg-chno-"051",CICLO7 VARIET FILMS.
+https://video.wixstatic.com/video/08276b_b9c2b7ddeae0431fa7e3f93af1a9b304/720p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"052",CICLO7.SOLICITA TU PELICULA. ssiptv.cineencasa@gmail.com
+https://video.wixstatic.com/video/08276b_4b02805696da4890b0ae81d527e772cb/480p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"053",MULTIPLAY SERIES. OPERACION LIONESS.TEMP2.CAP 07.MARTES NUEVO EPISODIO 
+https://video.wixstatic.com/video/08276b_73cd06fdd6c14996abbc71fa2e9db88f/720p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"054",MULTIPLAY SERIES 2.VISION QUEST.CAP 03.MARTES NUEVA EPISODIO 
+https://video.wixstatic.com/video/08276b_32097183d10e47c2ba5604f83e53c5b2/720p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"055",MULTIPLAY SERIES 3.ESCALOFRIOS. CAP 07.MARTES NUEVO ESTRENO 
+https://video.wixstatic.com/video/08276b_7ae026e147944ff8aaa8efba54556441/720p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"056",MULTIPLAY ESTRENOS.AJUSTE DE CUENTAS.MARTES NUEVO ESTRENO.
+https://video.wixstatic.com/video/08276b_ee5ae49a2fe44f89ae9a72c05670166b/720p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"057",MULTIPLAY ESTRENOS 2.LADRONA SOLITARIA.MARTES NUEVO ESTRENO
+https://video.wixstatic.com/video/08276b_7783a3d350ff42e3b1c2dd464fcc33c6/720p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"058",MULTIPLAY ANIMES. HORA DE AVENTURA+TOM Y YERRY+CORAJE+FINAL SPACE+DB SUPER+GRAVITY FALLS+PIOLIN Y SILVETRE
+https://video.wixstatic.com/video/08276b_77c9f9988356435f95907556a271c947/480p/mp4/file.mp4
+
+#EXTINF:-1 tvg-chno-"059",CHAVO TV(ANIMADO,SERIES ) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/index.ts.m3u8
+
+#EXTINF:-1 tvg-chno-"060",CARTOON NETWORD CITY. (ANIMADOS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://envivo.cncity.live/hls/envivo.m3u8
+
+#EXTINF:-1 tvg-chno-"061",EUREKA COL (VARIADO, ANIMADO, PELICULAS)  SI NO TIENES SEÑAL VOLVEMOS. EN OCASIONES CARGAMOS CONTENIDO....
+https://mdstrm.com/live-stream-playlist/6952e02d19eabace52e2885f.m3u8
+
+#EXTINF:-1 tvg-chno-"062",ANIMA KIDS(ANIMADO,SERIES) SI NO TIENES SEÑAL VOLVEMOS. EN OCASIONES CARGAMOS CONTENIDO....
+https://live-evg8.tv360.bitel.com.pe/bitel/animakids/chunks.m3u8?uid=7621009
+
+#EXTINF:-1 tvg-chno-"063",TG GOOGLES. ( ANIMADOS) SI NO TIENES SEÑAL VOLVEMOS. EN OCASIONES CARGAMOS CONTENIDO....
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=514
+
+#EXTINF:-1 tvg-chno-"064",STV SIM CR. (SERIES,ANIMADOS,PELICULAS)SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
+
+#EXTINF:-1 tvg-chno-"065",DISNEY JUNIOR PARAMOUNT (ANIMADOS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+
+#EXTINF:-1 tvg-chno-"066",CLAN (ANIMADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.           
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_360.m3u8
+
+#EXTINF:-1 tvg-chno-"067",DISNEY PARAMOUNT(ANIMADOS, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO
+http://181.78.8.199:8000/play/a0dn/index.m3u8
+
+#EXTINF:-1 tvg-chno-"068",MAXANIME (PELICULAS ANIMADAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
+https://cdnlive.klicgo.net/maxanime/live/.m3u8
+
+#EXTINF:-1 tvg-chno-"069",CANAL INFANTI (ANIMADOS,PELICULAS, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalinfantil/playlist.m3u8
+
+#EXTINF:-1 tvg-chno-"070",FAILARMY USA NEW YORK (RISA) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAN CONTENIDO.....
+https://failarmy-international-it.samsung.wurl.tv/1200.m3u8
+
+#EXTINF:-1 tvg-chno-"071",CINE D.(FAMILIAR, VARIADO, PELICULAS ) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.... 
+https://canal.mediaserver.com.co/live/cinedios.m3u8 
+
+#EXTINF:-1 tvg-chno-"072",CORRIENTES AR (MUSICA, FAMILIAR, PELICULAS ) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://vivo.solumedia.com:19360/telemedia/telemedia.m3u8  
+
+#EXTINF:-1 tvg-chno-"073",TELEBENDICION .(FAMILIAR, VARIADO, PELICULAS ) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO
+https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/chunklist_w599574103.m3u8
+
+#EXTINF:-1 tvg-chno-"074",CBN EN ESPAÑOL (CASOS REALES, FAMILIAR) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
+https://fastly.live.brightcove.com/6383462549112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgzNDYyNTQ5MTEyIn0.g04lznsvgqgIXQt2ZH0H_tWtIeTsMgGjVORsjOJ0T6U/playlist-hls.m3u8  
+
+#EXTINF:-1 tvg-chno-"075",TELEVISA ( NOVELAS)
+https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8  
+
+#EXTINF:-1 tvg-chno-"076",DW (DOCUMENTAL, NOTICIAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO..... 
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+
+#EXTINF:-1 tvg-chno-"077",RT (NOTICIAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO
+https://rt-esp.rttv.com/live/rtesp/playlist_800Kb.m3u8
+
+#EXTINF:-1 tvg-chno-"078",ANC TELEVISION COL. (VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO.
+https://live.amelbatv.co:81/anctvlive/index.m3u8
+
+#EXTINF:-1 tvg-chno-"079",NTN 24. 
+https://stream1.bitred.cl/ntn24/index.m3u8
+
+#EXTINF:-1 tvg-chno-"080",CARACOL DITU.CAPITAL TV COL.
+http://190.109.2.92:8000/play/a05u/index.m3u8
+
+#EXTINF:-1 tvg-chno-"081", TYC SPORTS USA. 
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+
+#EXTINF:0, 82.ESPN UNITETD STATES
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+
+#EXTINF:-1 tvg-chno-"083",WIN.NUESTRA TELE 
+https://stream1.bitred.cl/nuestra-tele/index.m3u8 
+
+#EXTINF:0,84. ESPN 3 (Peru) (🇵🇪) 82
+http://190.61.42.218:9000/play/a061/index.m3u8
+
+#EXTINF:0,85.AZTECA DEPORTES
+https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8  
+
+#EXTINF:-1 tvg-chno-"086",BEIN SPORTS XTRA X .SI NO TIENES SEÑAL VOLVEMOS PRONTO.
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-chno-"087","52",ESPN COL spot 
+http://190.61.42.218:9000/play/a062/index.m3u8  
+
+#EXTINF:0,ESPN 4  
+http://181.78.197.59:8000/play/a07n/index.m3u8
+
+#EXTINF:-1 tvg-chno-"089",BEIN XTRA Ñ ES . SI NO TIENES SEÑAL VOLVEMOS PRONTO
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
+
+#EXTINF:0,FS1
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+
 
