@@ -45,14 +45,14 @@ https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-chno-"015",BARBE GT (PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO.  CARGANDO CONTENIDO....
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8  
 
-#EXTINF:-1 tvg-chno-"016",ÑUBLE CL (VARIADO, PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO.  EN OCASIONES CARGAMOS CONTENIDO.....
-https://tv.arkeo.cl:1936/canalrtv/canalrtv/chunklist.m3u8 
+#EXTINF:-1 tvg-chno-"016",MOVIE TERROR (VARIADO, PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO.  EN OCASIONES CARGAMOS CONTENIDO.....
+https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/chunks.m3u8
 
 #EXTINF:-1 tvg-chno-"017",ZURQUI CR (VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO.EN OCASIONES CARGAMOS CONTENIDO.....
 https://videoserver.tmcreativos.com:19360/gesfnvpamn/gesfnvpamn.m3u8                    
 
-#EXTINF:-1 tvg-chno-"018", TVFLORENCIA GT (PELICULAS,CLASICOS,VARIADO, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGAN CONTENIDO.....
-https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8          
+#EXTINF:-1 tvg-chno-"018",LA MIL35 AR (PELICULAS,CLASICOS,VARIADO, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGAN CONTENIDO.....
+https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8          
 
 #EXTINF:-1 tvg-chno-"019",HISTORIA TV (DOCUMENTAL) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8           
@@ -567,7 +567,6 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
  
 
  
-
 
 
 
